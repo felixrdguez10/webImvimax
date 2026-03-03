@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colaboradores | INVIMAX</title>
+    <meta name="description"
+        content="Tu tienda de informática de confianza en Bollullos de la Mitación, Sevilla. Reparación de ordenadores, venta de equipos y componentes gaming.">
+    <!-- Google Fonts: Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-text">INVI<span class="highlight">MAX</span></span>
+            </a>
+            <nav class="nav-links">
+                <div class="nav-item">
+                    <a href="#hero">Inicio</a>
+                </div>
+                <div class="nav-item">
+                    <a href="planes-mantenimiento.html">Empresas</a>
+                </div>
+                <div class="nav-item">
+                    <a href="tarifas.html">Telefonía</a>
+                </div>
+
+                <div class="nav-item has-dropdown">
+                    <a href="tienda.html">Tienda <i class="fas fa-chevron-down text-xs ml-1"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="tienda.html?cat=pantallas">Reparaciones</a>
+                        <a href="tienda.html?cat=baterias">Baterías</a>
+                        <a href="tienda.html?cat=moviles">Móviles y Tablets</a>
+                        <a href="tienda.html?cat=accesorios">Accesorios</a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="contacto.html">Contacto</a>
+                </div>
+                <div class="nav-item">
+                    <a href="colaboradores.html">Colaboradores</a>
+                </div>
+            </nav>
+            <div class="nav-actions">
+                <a href="tel:+34610222873" class="btn btn-outline"><i class="fas fa-phone"></i> 610 22 28 73</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Abrir menú">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <div class="breadcrumbs">
+        <div class="container">
+            <a href="index.html">Inicio</a> &gt; <span>Colaboradores</span>
+        </div>
+    </div>
+    <section class="shop-hero" style="padding: 4rem 0;">
+        <div class="shop-hero-overlay"></div>
+        <div class="container shop-hero-content">
+            <h1>Acceso <span class="highlight">Colaboradores</span></h1>
+            <p>Panel exclusivo para profesionales y técnicos asociados.</p>
+        </div>
+    </section>
+    <section class="section-padding" style="background-color: var(--bg-light); padding: 5rem 0;">
+        <div class="container" style="max-width: 480px;">
+            <div
+                style="background: var(--white); padding: 3rem; border-radius: 16px; box-shadow: 0 15px 35px rgba(11, 19, 43, 0.08); border: 1px solid rgba(0,0,0,0.04);">
+
+                <div style="text-align: center; margin-bottom: 2.5rem;">
+                    <div
+                        style="width: 80px; height: 80px; background: rgba(0, 180, 216, 0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem auto;">
+                        <i class="fas fa-user-lock" style="font-size: 2.5rem; color: var(--highlight-color);"></i>
+                    </div>
+                    <h2 style="color: var(--primary-color); font-size: 1.8rem; margin-bottom: 0.5rem;">Iniciar Sesión
+                    </h2>
+                    <p style="color: #666; font-size: 0.95rem;">Introduce tus credenciales para continuar</p>
+                </div>
+
+                <form>
+                    <div class="form-group" style="margin-bottom: 1.5rem;">
+                        <label
+                            style="display: block; margin-bottom: 0.8rem; color: var(--primary-color); font-weight: 600; font-size: 0.9rem;">Usuario
+                            o Correo Electrónico</label>
+                        <div style="position: relative;">
+                            <i class="fas fa-envelope"
+                                style="position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: #a0aec0;"></i>
+                            <input type="text" placeholder="ejemplo@imvimax.es"
+                                style="width: 100%; padding: 1rem 1rem 1rem 3rem; border-radius: 8px; border: 2px solid #e2e8f0; background: #f8fafc; color: var(--text-dark); font-family: inherit; font-size: 1rem; transition: all 0.3s; outline: none;"
+                                onfocus="this.style.borderColor='var(--highlight-color)'; this.style.background='#fff'"
+                                onblur="if(this.value==='') this.style.borderColor='#e2e8f0'; this.style.background='#f8fafc'"
+                                required>
+                        </div>
+                    </div>
+
+                    <div class="form-group" style="margin-bottom: 1.5rem;">
+                        <label
+                            style="display: block; margin-bottom: 0.8rem; color: var(--primary-color); font-weight: 600; font-size: 0.9rem;">Contraseña</label>
+                        <div style="position: relative;">
+                            <i class="fas fa-lock"
+                                style="position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: #a0aec0;"></i>
+                            <input type="password" placeholder="••••••••"
+                                style="width: 100%; padding: 1rem 1rem 1rem 3rem; border-radius: 8px; border: 2px solid #e2e8f0; background: #f8fafc; color: var(--text-dark); font-family: inherit; font-size: 1rem; transition: all 0.3s; outline: none;"
+                                onfocus="this.style.borderColor='var(--highlight-color)'; this.style.background='#fff'"
+                                onblur="if(this.value==='') this.style.borderColor='#e2e8f0'; this.style.background='#f8fafc'"
+                                required>
+                        </div>
+                    </div>
+
+                    <div class="form-group"
+                        style="margin-bottom: 2rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
+                        <div style="display: flex; align-items: center; gap: 8px;">
+                            <input type="checkbox" id="remember"
+                                style="accent-color: var(--highlight-color); width: 16px; height: 16px; cursor: pointer;">
+                            <label for="remember"
+                                style="color: #4a5568; font-size: 0.9rem; cursor: pointer;">Recuérdame</label>
+                        </div>
+                        <a href="#"
+                            style="color: var(--highlight-color); font-size: 0.9rem; font-weight: 600; text-decoration: none;">¿Olvidaste
+                            tu contraseña?</a>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary"
+                        style="width: 100%; padding: 1rem; font-size: 1.1rem; border-radius: 8px; box-shadow: 0 4px 15px rgba(0, 180, 216, 0.3); display: flex; justify-content: center; align-items: center; gap: 10px;">
+                        Acceder al Panel <i class="fas fa-arrow-right"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h3>INVI<span class="highlight">MAX</span></h3>
+                <p>Tu tienda de informática de confianza en Sevilla. Profesionales apasionados por la tecnología a tu
+                    servicio.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Enlaces Rápidos</h3>
+                <ul>
+                    <li><a href="#hero">Inicio</a></li>
+                    <li><a href="#sobre-nosotros">Sobre Nosotros</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-legal">
+                <h3>Legal</h3>
+                <ul>
+                    <li><a href="#">Aviso Legal</a></li>
+                    <li><a href="#">Política de Privacidad</a></li>
+                    <li><a href="#">Cookies</a></li>
+                    <li><a href="#">Próximamente: Tienda Online</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 INVIMAX. Todos los derechos reservados. Diseñado para ofrecer la mejor experiencia en
+                reparación y venta de informática.</p>
+        </div>
+    </footer>
+
+    <!-- Botón Whatsapp Flotante -->
+    <a href="https://wa.me/34610222873?text=Hola,%20me%20gustaría%20hacer%20una%20consulta" class="whatsapp-btn"
+        target="_blank" aria-label="Chat en WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>

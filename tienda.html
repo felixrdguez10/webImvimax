@@ -1,0 +1,990 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda | INVIMAX Bollullos de la Mitación</title>
+    <meta name="description"
+        content="Encuentra móviles, componentes, repuestos y la mejor tecnología en nuestra tienda INVIMAX.">
+    <!-- Google Fonts: Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- HEADER (Idéntico a index.html pero con enlaces ajustados) -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-text">INVI<span class="highlight">MAX</span></span>
+            </a>
+            <nav class="nav-links">
+                <div class="nav-item">
+                    <a href="index.html#hero">Inicio</a>
+                </div>
+                <div class="nav-item">
+                    <a href="planes-mantenimiento.html">Empresas</a>
+                </div>
+                <div class="nav-item">
+                    <a href="tarifas.html">Telefonía</a>
+                </div>
+                
+                <div class="nav-item has-dropdown active">
+                    <a href="tienda.html">Tienda <i class="fas fa-chevron-down text-xs ml-1"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="#" class="shop-filter-link" data-target="pantallas">Reparaciones</a>
+                        <a href="#" class="shop-filter-link" data-target="otros_repuestos">Otros Repuestos</a>
+                        <a href="#" class="shop-filter-link" data-target="baterias">Baterías</a>
+                        <a href="#" class="shop-filter-link" data-target="moviles">Móviles y Tablets</a>
+                        <a href="#" class="shop-filter-link" data-target="accesorios">Accesorios</a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="contacto.html">Contacto</a>
+                </div>
+                <div class="nav-item">
+                    <a href="colaboradores.html">Colaboradores</a>
+                </div>
+            </nav>
+            <div class="nav-actions">
+                <a href="tel:+34610222873" class="btn btn-outline"><i class="fas fa-phone"></i> 610 22 28 73</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Abrir menú">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- SHOP HERO -->
+    <section class="shop-hero">
+        <div class="shop-hero-overlay"></div>
+        <div class="container shop-hero-content">
+            <h1>VENTA DE <span class="highlight">ORDENADORES Y MÓVILES</span></h1>
+            <p>Encuentra las mejores marcas a precios especiales</p>
+            <a href="contacto.html" class="btn btn-secondary mt-4">Quiero un presupuesto</a>
+        </div>
+    </section>
+
+    <!-- BREADCRUMBS -->
+    <div class="breadcrumbs">
+        <div class="container">
+            <a href="index.html">Inicio</a> &gt; <span>Tienda</span>
+        </div>
+    </div>
+
+    <!-- TIENDA (RIM MOBILE STYLE) -->
+    <section id="tienda" class="shop">
+        <div class="container">
+            <div class="shop-container">
+                <!-- Sidebar de Filtros Múltiples -->
+                <aside class="shop-sidebar">
+                    <div class="filter-group">
+                        <h3>Categorías</h3>
+                        <ul class="filter-list" id="category-filter">
+                            <li class="active" data-filter="all">Todas</li>
+                            <li data-filter="pantallas">Reparación Pantallas</li>
+                            <li data-filter="baterias">Baterías</li>
+                            <li data-filter="otros_repuestos">Otros Repuestos</li>
+                            <li data-filter="moviles">Móviles y Tablets</li>
+                            <li data-filter="monitores">Monitores</li>
+                            <li data-filter="accesorios">Accesorios</li>
+                        </ul>
+                    </div>
+
+                    <div class="filter-group mt-4">
+                        <h3>Marca</h3>
+                        <ul class="filter-list" id="brand-filter">
+                            <li class="active" data-filter="all">Todas</li>
+                            <li data-filter="apple">Apple</li>
+                            <li data-filter="samsung">Samsung</li>
+                            <li data-filter="xiaomi">Xiaomi</li>
+                            <li data-filter="lg">LG</li>
+                            <li data-filter="asus">Asus</li>
+                            <li data-filter="msi">MSI</li>
+                        </ul>
+                    </div>
+
+                    <div class="filter-group mt-4">
+                        <h3>Pulgadas (Monitores)</h3>
+                        <ul class="filter-list" id="inches-filter">
+                            <li class="active" data-filter="all">Todas</li>
+                            <li data-filter="24">24"</li>
+                            <li data-filter="27">27"</li>
+                            <li data-filter="32">32"</li>
+                            <li data-filter="34">Ultrawide 34"</li>
+                        </ul>
+                    </div>
+                </aside>
+
+                <!-- Grid de Productos -->
+                <main class="shop-grid" id="shop-grid">
+                    <div class='product-card' data-category='pantallas' data-brand='apple' data-inches='all'>
+                        <div class='product-badge'>Novedad</div>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1603921326210-6ead2cd6ba59?auto=format&fit=crop&q=80&w=600' alt='Pantalla Original iPhone 16 Pro Max'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Reparación Pantallas</span>
+                            <h4>Pantalla Original iPhone 16 Pro Max</h4>
+                            <div class='product-price'>
+                                <span class='price-current'>280,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='pantallas' data-brand='apple' data-inches='all'>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?auto=format&fit=crop&q=80&w=600' alt='Cambio Pantalla iPhone 15 Pro'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Reparación Pantallas</span>
+                            <h4>Cambio Pantalla iPhone 15 Pro</h4>
+                            <div class='product-price'>
+                                <span class='price-old'>260,00 €</span>
+                                <span class='price-current'>239,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='pantallas' data-brand='apple' data-inches='all'>
+                        <div class='product-badge'>Oferta</div>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1512054502232-10a0a035d672?auto=format&fit=crop&q=80&w=600' alt='Cambio Pantalla iPhone 14 Pro Max'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Reparación Pantallas</span>
+                            <h4>Cambio Pantalla iPhone 14 Pro Max</h4>
+                            <div class='product-price'>
+                                <span class='price-old'>210,00 €</span>
+                                <span class='price-current'>189,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='pantallas' data-brand='apple' data-inches='all'>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1585060544812-6b45742d762f?auto=format&fit=crop&q=80&w=600' alt='Pantalla iPhone 13 Pro'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Reparación Pantallas</span>
+                            <h4>Pantalla iPhone 13 Pro</h4>
+                            <div class='product-price'>
+                                <span class='price-current'>145,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='pantallas' data-brand='apple' data-inches='all'>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1556656793-08538906a9f8?auto=format&fit=crop&q=80&w=600' alt='Pantalla iPhone 12 Pro'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Reparación Pantallas</span>
+                            <h4>Pantalla iPhone 12 Pro</h4>
+                            <div class='product-price'>
+                                <span class='price-old'>120,00 €</span>
+                                <span class='price-current'>99,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='pantallas' data-brand='apple' data-inches='all'>
+                        <div class='product-badge'>Básico</div>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1536844443204-58f2be41639f?auto=format&fit=crop&q=80&w=600' alt='Pantalla iPhone 11'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Reparación Pantallas</span>
+                            <h4>Pantalla iPhone 11</h4>
+                            <div class='product-price'>
+                                <span class='price-current'>69,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='pantallas' data-brand='apple' data-inches='all'>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&q=80&w=600' alt='Cambio Pantalla iPad Pro 12.9"'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Reparación Pantallas</span>
+                            <h4>Cambio Pantalla iPad Pro 12.9"</h4>
+                            <div class='product-price'>
+                                <span class='price-current'>199,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='pantallas' data-brand='samsung' data-inches='all'>
+                        <div class='product-badge'>Premium</div>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?auto=format&fit=crop&q=80&w=600' alt='Pantalla Samsung Galaxy S24 Ultra'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Reparación Pantallas</span>
+                            <h4>Pantalla Samsung Galaxy S24 Ultra</h4>
+                            <div class='product-price'>
+                                <span class='price-old'>290,00 €</span>
+                                <span class='price-current'>250,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='pantallas' data-brand='samsung' data-inches='all'>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1605236453673-89efdf7e3768?auto=format&fit=crop&q=80&w=600' alt='Pantalla Samsung Galaxy S23'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Reparación Pantallas</span>
+                            <h4>Pantalla Samsung Galaxy S23</h4>
+                            <div class='product-price'>
+                                <span class='price-current'>150,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='pantallas' data-brand='samsung' data-inches='all'>
+                        <div class='product-badge'>Rebajado</div>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1541480601022-2308c0f0003e?auto=format&fit=crop&q=80&w=600' alt='Pantalla Samsung Galaxy S22'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Reparación Pantallas</span>
+                            <h4>Pantalla Samsung Galaxy S22</h4>
+                            <div class='product-price'>
+                                <span class='price-old'>150,00 €</span>
+                                <span class='price-current'>120,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='pantallas' data-brand='samsung' data-inches='all'>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80&w=600' alt='Pantalla Samsung Galaxy A54'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Reparación Pantallas</span>
+                            <h4>Pantalla Samsung Galaxy A54</h4>
+                            <div class='product-price'>
+                                <span class='price-current'>85,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='pantallas' data-brand='xiaomi' data-inches='all'>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1598327105666-5b89351cb31b?auto=format&fit=crop&q=80&w=600' alt='Pantalla Xiaomi Poco F5 Pro'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Reparación Pantallas</span>
+                            <h4>Pantalla Xiaomi Poco F5 Pro</h4>
+                            <div class='product-price'>
+                                <span class='price-current'>110,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='pantallas' data-brand='xiaomi' data-inches='all'>
+                        <div class='product-badge'>Oferta</div>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&q=80&w=600' alt='Pantalla Xiaomi Redmi Note 13 Pro'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Reparación Pantallas</span>
+                            <h4>Pantalla Xiaomi Redmi Note 13 Pro</h4>
+                            <div class='product-price'>
+                                <span class='price-old'>100,00 €</span>
+                                <span class='price-current'>85,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='pantallas' data-brand='xiaomi' data-inches='all'>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1586953208448-b95a792e80f4?auto=format&fit=crop&q=80&w=600' alt='Pantalla Xiaomi Mi 11 Lite'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Reparación Pantallas</span>
+                            <h4>Pantalla Xiaomi Mi 11 Lite</h4>
+                            <div class='product-price'>
+                                <span class='price-current'>70,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='baterias' data-brand='apple' data-inches='all'>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1616348436168-de43ad0db179?auto=format&fit=crop&q=80&w=600' alt='Batería Original iPhone 15 Pro'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Baterías</span>
+                            <h4>Batería Original iPhone 15 Pro</h4>
+                            <div class='product-price'>
+                                <span class='price-current'>79,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='baterias' data-brand='apple' data-inches='all'>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1585060544812-6b45742d762f?auto=format&fit=crop&q=80&w=600' alt='Batería iPhone 14 Pro'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Baterías</span>
+                            <h4>Batería iPhone 14 Pro</h4>
+                            <div class='product-price'>
+                                <span class='price-current'>65,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='baterias' data-brand='apple' data-inches='all'>
+                        <div class='product-badge'>Oferta</div>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1591122607994-6d9e03d3f901?auto=format&fit=crop&q=80&w=600' alt='Sustitución Batería iPhone 12'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Baterías</span>
+                            <h4>Sustitución Batería iPhone 12</h4>
+                            <div class='product-price'>
+                                <span class='price-old'>55,00 €</span>
+                                <span class='price-current'>45,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='baterias' data-brand='apple' data-inches='all'>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1605170439002-90845e8c0137?auto=format&fit=crop&q=80&w=600' alt='Batería Alta Capacidad iPhone 11'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Baterías</span>
+                            <h4>Batería Alta Capacidad iPhone 11</h4>
+                            <div class='product-price'>
+                                <span class='price-current'>39,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='baterias' data-brand='samsung' data-inches='all'>
+                        <div class='product-badge'>Premium</div>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1605236453806-6ff36851218e?auto=format&fit=crop&q=80&w=600' alt='Batería Galaxy S23 Ultra'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Baterías</span>
+                            <h4>Batería Galaxy S23 Ultra</h4>
+                            <div class='product-price'>
+                                <span class='price-current'>65,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='baterias' data-brand='samsung' data-inches='all'>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80&w=600' alt='Batería Galaxy S22'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Baterías</span>
+                            <h4>Batería Galaxy S22</h4>
+                            <div class='product-price'>
+                                <span class='price-current'>50,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='baterias' data-brand='samsung' data-inches='all'>
+                        <div class='product-badge'>Económico</div>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1541480601022-2308c0f0003e?auto=format&fit=crop&q=80&w=600' alt='Batería Original Galaxy A53'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Baterías</span>
+                            <h4>Batería Original Galaxy A53</h4>
+                            <div class='product-price'>
+                                <span class='price-current'>40,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='baterias' data-brand='xiaomi' data-inches='all'>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&q=80&w=600' alt='Cambio Batería Xiaomi Redmi Note 12'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Baterías</span>
+                            <h4>Cambio Batería Xiaomi Redmi Note 12</h4>
+                            <div class='product-price'>
+                                <span class='price-current'>35,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='baterias' data-brand='xiaomi' data-inches='all'>
+                        <div class='product-badge'>Oferta</div>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1598327105666-5b89351cb31b?auto=format&fit=crop&q=80&w=600' alt='Cambio Batería Xiaomi Mi 11'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Baterías</span>
+                            <h4>Cambio Batería Xiaomi Mi 11</h4>
+                            <div class='product-price'>
+                                <span class='price-old'>49,00 €</span>
+                                <span class='price-current'>39,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='otros_repuestos' data-brand='apple' data-inches='all'>
+                        <div class='product-badge'>Express</div>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&q=80&w=600' alt='Terapia Mojado iPhone 13/14 (Limpieza Placa)'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Otros Repuestos</span>
+                            <h4>Terapia Mojado iPhone 13/14 (Limpieza Placa)</h4>
+                            <div class='product-price'>
+                                <span class='price-current'>49,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='otros_repuestos' data-brand='apple' data-inches='all'>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?auto=format&fit=crop&q=80&w=600' alt='Sustitución Lente Cámara iPhone 14 Pro'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Otros Repuestos</span>
+                            <h4>Sustitución Lente Cámara iPhone 14 Pro</h4>
+                            <div class='product-price'>
+                                <span class='price-old'>75,00 €</span>
+                                <span class='price-current'>59,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='otros_repuestos' data-brand='apple' data-inches='all'>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1565849904461-04a58ad377e0?auto=format&fit=crop&q=80&w=600' alt='Reparación Puerto de Carga iPhone 12'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Otros Repuestos</span>
+                            <h4>Reparación Puerto de Carga iPhone 12</h4>
+                            <div class='product-price'>
+                                <span class='price-current'>49,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='otros_repuestos' data-brand='apple' data-inches='all'>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1620600121703-a15e6179b889?auto=format&fit=crop&q=80&w=600' alt='Micrófono / Auricular iPhone 11'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Otros Repuestos</span>
+                            <h4>Micrófono / Auricular iPhone 11</h4>
+                            <div class='product-price'>
+                                <span class='price-current'>35,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='otros_repuestos' data-brand='samsung' data-inches='all'>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80&w=600' alt='Limpieza Samsung Galaxy Mojado'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Otros Repuestos</span>
+                            <h4>Limpieza Samsung Galaxy Mojado</h4>
+                            <div class='product-price'>
+                                <span class='price-current'>45,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='otros_repuestos' data-brand='samsung' data-inches='all'>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&q=80&w=600' alt='Lente Cámara Galaxy S23 Ultra'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Otros Repuestos</span>
+                            <h4>Lente Cámara Galaxy S23 Ultra</h4>
+                            <div class='product-price'>
+                                <span class='price-current'>40,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='otros_repuestos' data-brand='samsung' data-inches='all'>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1605236453673-89efdf7e3768?auto=format&fit=crop&q=80&w=600' alt='Conector Tipo C Samsung S22'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Otros Repuestos</span>
+                            <h4>Conector Tipo C Samsung S22</h4>
+                            <div class='product-price'>
+                                <span class='price-current'>45,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='otros_repuestos' data-brand='xiaomi' data-inches='all'>
+                        <div class='product-badge'>Oferta</div>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1621330396167-15d312dd51ea?auto=format&fit=crop&q=80&w=600' alt='Sustitución Botón Encendido Xiaomi Poco'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Otros Repuestos</span>
+                            <h4>Sustitución Botón Encendido Xiaomi Poco</h4>
+                            <div class='product-price'>
+                                <span class='price-old'>45,00 €</span>
+                                <span class='price-current'>35,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='otros_repuestos' data-brand='xiaomi' data-inches='all'>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1598327105666-5b89351cb31b?auto=format&fit=crop&q=80&w=600' alt='Cámara Trasera Xiaomi Redmi Note 12 Pro'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Otros Repuestos</span>
+                            <h4>Cámara Trasera Xiaomi Redmi Note 12 Pro</h4>
+                            <div class='product-price'>
+                                <span class='price-current'>55,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='moviles' data-brand='apple' data-inches='all'>
+                        <div class='product-badge'>Nuevo</div>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1695048133142-1e208a1087bc?auto=format&fit=crop&w=600&q=80' alt='iPhone 15 Pro 256GB Titanio Libre'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Móviles y Tablets</span>
+                            <h4>iPhone 15 Pro 256GB Titanio Libre</h4>
+                            <div class='product-price'>
+                                <span class='price-current'>1.099,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='moviles' data-brand='apple' data-inches='all'>
+                        <div class='product-badge'>Seminuevo</div>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1603921326210-6ead2cd6ba59?auto=format&fit=crop&w=600&q=80' alt='iPhone 14 Pro 128GB Salud 98%'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Móviles y Tablets</span>
+                            <h4>iPhone 14 Pro 128GB Salud 98%</h4>
+                            <div class='product-price'>
+                                <span class='price-old'>899,00 €</span>
+                                <span class='price-current'>799,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='moviles' data-brand='apple' data-inches='all'>
+                        <div class='product-badge'>Ocasión</div>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?auto=format&fit=crop&w=600&q=80' alt='iPhone 13 Seminuevo 128GB'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Móviles y Tablets</span>
+                            <h4>iPhone 13 Seminuevo 128GB</h4>
+                            <div class='product-price'>
+                                <span class='price-old'>529,00 €</span>
+                                <span class='price-current'>449,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='moviles' data-brand='apple' data-inches='all'>
+                        <div class='product-badge'>Ocasión</div>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1556656793-08538906a9f8?auto=format&fit=crop&w=600&q=80' alt='iPhone 12 Mini 64GB Reacondicionado'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Móviles y Tablets</span>
+                            <h4>iPhone 12 Mini 64GB Reacondicionado</h4>
+                            <div class='product-price'>
+                                <span class='price-current'>299,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='moviles' data-brand='samsung' data-inches='all'>
+                        <div class='product-badge'>Nuevo</div>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?auto=format&fit=crop&q=80&w=600' alt='Samsung Galaxy S24 Ultra 512GB'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Móviles y Tablets</span>
+                            <h4>Samsung Galaxy S24 Ultra 512GB</h4>
+                            <div class='product-price'>
+                                <span class='price-current'>1.349,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='moviles' data-brand='samsung' data-inches='all'>
+                        <div class='product-badge'>Seminuevo</div>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80&w=600' alt='Samsung Galaxy S22 Ultra Grado A'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Móviles y Tablets</span>
+                            <h4>Samsung Galaxy S22 Ultra Grado A</h4>
+                            <div class='product-price'>
+                                <span class='price-old'>699,00 €</span>
+                                <span class='price-current'>599,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='moviles' data-brand='samsung' data-inches='all'>
+                        <div class='product-badge'>Venta Flash</div>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1605236453673-89efdf7e3768?auto=format&fit=crop&q=80&w=600' alt='Samsung Galaxy A54 5G 128GB'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Móviles y Tablets</span>
+                            <h4>Samsung Galaxy A54 5G 128GB</h4>
+                            <div class='product-price'>
+                                <span class='price-old'>349,00 €</span>
+                                <span class='price-current'>299,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='moviles' data-brand='xiaomi' data-inches='all'>
+                        <div class='product-badge'>Novedad</div>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1598327105666-5b89351cb31b?auto=format&fit=crop&q=80&w=600' alt='Xiaomi Poco X6 Pro 5G 256GB'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Móviles y Tablets</span>
+                            <h4>Xiaomi Poco X6 Pro 5G 256GB</h4>
+                            <div class='product-price'>
+                                <span class='price-current'>329,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='moviles' data-brand='xiaomi' data-inches='all'>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&q=80&w=600' alt='Xiaomi Redmi Note 13 Pro+ 5G'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Móviles y Tablets</span>
+                            <h4>Xiaomi Redmi Note 13 Pro+ 5G</h4>
+                            <div class='product-price'>
+                                <span class='price-current'>399,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='monitores' data-brand='lg' data-inches='24'>
+                        <div class='product-badge'>Oferta</div>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1586952518485-11b180e92764?auto=format&fit=crop&q=80&w=600' alt='Monitor LG 24" IPS FHD Ofimática'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Monitores</span>
+                            <h4>Monitor LG 24" IPS FHD Ofimática</h4>
+                            <div class='product-price'>
+                                <span class='price-old'>129,00 €</span>
+                                <span class='price-current'>99,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='monitores' data-brand='lg' data-inches='27'>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1527443195645-1133f7f28990?auto=format&fit=crop&q=80&w=600' alt='Monitor LG 27" IPS 75Hz Diseño'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Monitores</span>
+                            <h4>Monitor LG 27" IPS 75Hz Diseño</h4>
+                            <div class='product-price'>
+                                <span class='price-current'>149,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='monitores' data-brand='lg' data-inches='34'>
+                        <div class='product-badge'>Pro</div>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1585776245991-cf89dd7fc73a?auto=format&fit=crop&q=80&w=600' alt='LG Ultrawide 34" 21:9 WQHD'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Monitores</span>
+                            <h4>LG Ultrawide 34" 21:9 WQHD</h4>
+                            <div class='product-price'>
+                                <span class='price-old'>450,00 €</span>
+                                <span class='price-current'>399,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='monitores' data-brand='samsung' data-inches='24'>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1586952518485-11b180e92764?auto=format&fit=crop&q=80&w=600' alt='Samsung Essential 24" FHD'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Monitores</span>
+                            <h4>Samsung Essential 24" FHD</h4>
+                            <div class='product-price'>
+                                <span class='price-current'>119,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='monitores' data-brand='samsung' data-inches='27'>
+                        <div class='product-badge'>Más Vendido</div>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1527443195645-1133f7f28990?auto=format&fit=crop&q=80&w=600' alt='Samsung Odyssey G5 27" Curvo 144Hz'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Monitores</span>
+                            <h4>Samsung Odyssey G5 27" Curvo 144Hz</h4>
+                            <div class='product-price'>
+                                <span class='price-current'>249,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='monitores' data-brand='samsung' data-inches='32'>
+                        <div class='product-badge'>Premium</div>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1616053303641-a6cebdd85db1?auto=format&fit=crop&q=80&w=600' alt='Samsung Smart Monitor M8 32" 4K'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Monitores</span>
+                            <h4>Samsung Smart Monitor M8 32" 4K</h4>
+                            <div class='product-price'>
+                                <span class='price-current'>599,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='monitores' data-brand='asus' data-inches='24'>
+                        <div class='product-badge'>eSports</div>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&q=80&w=600' alt='ASUS TUF Gaming 24" 165Hz'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Monitores</span>
+                            <h4>ASUS TUF Gaming 24" 165Hz</h4>
+                            <div class='product-price'>
+                                <span class='price-old'>210,00 €</span>
+                                <span class='price-current'>179,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='monitores' data-brand='asus' data-inches='27'>
+                        <div class='product-badge'>Gaming</div>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1552831388-6a0b35077328?auto=format&fit=crop&q=80&w=600' alt='ASUS ROG Strix 27" 240Hz 1ms'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Monitores</span>
+                            <h4>ASUS ROG Strix 27" 240Hz 1ms</h4>
+                            <div class='product-price'>
+                                <span class='price-current'>389,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='monitores' data-brand='msi' data-inches='27'>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1527443202974-9b5974bcbfd4?auto=format&fit=crop&q=80&w=600' alt='MSI Optix G27 27" Curvo 165Hz'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Monitores</span>
+                            <h4>MSI Optix G27 27" Curvo 165Hz</h4>
+                            <div class='product-price'>
+                                <span class='price-current'>219,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='monitores' data-brand='msi' data-inches='32'>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1616053303641-a6cebdd85db1?auto=format&fit=crop&q=80&w=600' alt='MSI Optix 32" 4K UHD'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Monitores</span>
+                            <h4>MSI Optix 32" 4K UHD</h4>
+                            <div class='product-price'>
+                                <span class='price-current'>450,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='accesorios' data-brand='apple' data-inches='all'>
+                        <div class='product-badge'>Top</div>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1600294037681-c80b4cb5b434?auto=format&fit=crop&q=80&w=600' alt='AirPods Pro 2ª Generación'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Accesorios</span>
+                            <h4>AirPods Pro 2ª Generación</h4>
+                            <div class='product-price'>
+                                <span class='price-current'>249,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='accesorios' data-brand='apple' data-inches='all'>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1606220838315-056192d5e927?auto=format&fit=crop&q=80&w=600' alt='Funda Silicona MagSafe iPhone 15 Pro'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Accesorios</span>
+                            <h4>Funda Silicona MagSafe iPhone 15 Pro</h4>
+                            <div class='product-price'>
+                                <span class='price-current'>39,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='accesorios' data-brand='apple' data-inches='all'>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1628236319813-fdf6968d9070?auto=format&fit=crop&q=80&w=600' alt='Cargador Original 20W Apple'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Accesorios</span>
+                            <h4>Cargador Original 20W Apple</h4>
+                            <div class='product-price'>
+                                <span class='price-current'>25,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='accesorios' data-brand='samsung' data-inches='all'>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&q=80&w=600' alt='Galaxy Buds2 Pro Inalámbricos'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Accesorios</span>
+                            <h4>Galaxy Buds2 Pro Inalámbricos</h4>
+                            <div class='product-price'>
+                                <span class='price-old'>179,00 €</span>
+                                <span class='price-current'>149,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='accesorios' data-brand='samsung' data-inches='all'>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&q=80&w=600' alt='Cargador Carga Súper Rápida 45W'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Accesorios</span>
+                            <h4>Cargador Carga Súper Rápida 45W</h4>
+                            <div class='product-price'>
+                                <span class='price-current'>39,90 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='accesorios' data-brand='all' data-inches='all'>
+                        <div class='product-badge'>Básico</div>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1605648813897-4c7fa436eb46?auto=format&fit=crop&q=80&w=600' alt='Protector Cristal Templado Premium 9H'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Accesorios</span>
+                            <h4>Protector Cristal Templado Premium 9H</h4>
+                            <div class='product-price'>
+                                <span class='price-current'>10,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='accesorios' data-brand='all' data-inches='all'>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&q=80&w=600' alt='Cable Datos USB-C a USB-C Trenzado'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Accesorios</span>
+                            <h4>Cable Datos USB-C a USB-C Trenzado</h4>
+                            <div class='product-price'>
+                                <span class='price-current'>12,90 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class='product-card' data-category='accesorios' data-brand='all' data-inches='all'>
+                        <div class='product-badge'>Gaming</div>
+                        <div class='product-image'>
+                            <img src='https://images.unsplash.com/photo-1613040809024-b4ef7ba99bc3?auto=format&fit=crop&q=80&w=600' alt='Auriculares Inalámbricos Bluetooth 5.3'>
+                        </div>
+                        <div class='product-info'>
+                            <span class='product-category'>Accesorios</span>
+                            <h4>Auriculares Inalámbricos Bluetooth 5.3</h4>
+                            <div class='product-price'>
+                                <span class='price-old'>35,00 €</span>
+                                <span class='price-current'>25,00 €</span>
+                            </div>
+                            <button class='btn btn-primary btn-sm btn-product'>Ver Detalles</button>
+                        </div>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h3>INVI<span class="highlight">MAX</span></h3>
+                <p>Tu tienda de informática de confianza en Sevilla. Profesionales apasionados por la tecnología a tu
+                    servicio.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Enlaces Rápidos</h3>
+                <ul>
+                    <li><a href="index.html#hero">Inicio</a></li>
+                    <li><a href="index.html#sobre-nosotros">Sobre Nosotros</a></li>
+                    <li><a href="index.html#servicios">Servicios</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-legal">
+                <h3>Legal</h3>
+                <ul>
+                    <li><a href="#">Aviso Legal</a></li>
+                    <li><a href="#">Política de Privacidad</a></li>
+                    <li><a href="#">Cookies</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 INVIMAX. Todos los derechos reservados. Diseñado para ofrecer la mejor experiencia en
+                reparación y venta de informática.</p>
+        </div>
+    </footer>
+
+    <!-- Botón Whatsapp Flotante -->
+    <a href="https://wa.me/34610222873?text=Hola,%20me%20gustaría%20hacer%20una%20consulta" class="whatsapp-btn"
+        target="_blank" aria-label="Chat en WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
